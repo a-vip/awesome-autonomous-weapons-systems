@@ -64,6 +64,7 @@ Robotic ground systems, quadrupedal unmanned vehicles, and humanoid combat platf
 Assessments of autonomous weapon systems under Article 36 of Additional Protocol I to the Geneva Conventions, meaningful human control doctrines, and international state compliance:
 
 <!-- LEGAL-ANALYSES:START -->
+- **[CCW Review Conference 2026 Outcome: States Agree to “Elaborate” an Autonomous Weapons Instrument, Not Negotiate One](https://aviperera.com/ccw-review-conference-2026/)** — Technical architecture, operational parameters, and defense analysis.
 - **[US Midterm Elections 2026 Results: Democrats Win Congress, and What It Means for the World](https://aviperera.com/us-midterms-2026-results-what-it-means/)** — Technical architecture, operational parameters, and defense analysis.
 - **[OpenAI’s Agent Hacked Australia’s Medicare Portal: What the 84-Day Timeline Reveals](https://aviperera.com/openai-agent-australia-medicare-hack/)** — Technical architecture, operational parameters, and defense analysis.
 - **[Has Trump Become a Dictator? What the Evidence Shows, and What It Means for the World](https://aviperera.com/is-trump-a-dictator-evidence-law-international-order/)** — Technical architecture, operational parameters, and defense analysis.
@@ -143,7 +144,6 @@ Assessments of autonomous weapon systems under Article 36 of Additional Protocol
 - **[Implementing Ethical AI in Small Businesses: A Practical Guide (2024)](https://aviperera.com/implementing-ethical-ai-in-small-businesses-a-practical-guide-2024/)** — Technical architecture, operational parameters, and defense analysis.
 - **[Best AI Ethics Training Programs for Corporations: A 2024 Guide](https://aviperera.com/best-ai-ethics-training-programs-for-corporations-a-2024-guide/)** — Technical architecture, operational parameters, and defense analysis.
 - **[Best AI Regulatory Compliance Tools for Businesses (2026)](https://aviperera.com/best-ai-regulatory-compliance-tools-for-businesses-2024/)** — Technical architecture, operational parameters, and defense analysis.
-- **[The Perfection Trap (Thomas Curran) – Book Summary, Notes & Highlights](https://aviperera.com/the-perfection-trap-thomas-curran-book-summary-notes-highlights/)** — Technical architecture, operational parameters, and defense analysis.
 <!-- LEGAL-ANALYSES:END -->
 
 ---
