@@ -26,6 +26,7 @@ Maintained by **[Avi Perera](https://aviperera.com)** — AI Governance Research
 Technical architecture, algorithmic targeting systems, and operational parameters of loitering munitions, VTOL drones, and autonomous combat aircraft:
 
 <!-- AUTONOMOUS-SYSTEMS:START -->
+- **[Shahed Drone (Shahed 136 / Geran 2)](https://aviperera.com/shahed-136-geran-2/)** — Technical architecture, operational parameters, and defense analysis.
 - **[V-BAT (MQ-35)](https://aviperera.com/v-bat-mq-35/)** — Technical architecture, operational parameters, and defense analysis.
 - **[Switchblade 300 and 600 Loitering Munitions](https://aviperera.com/switchblade-300-600/)** — Technical architecture, operational parameters, and defense analysis.
 - **[Foundation Phantom MK-1 and MK-2](https://aviperera.com/foundation-phantom-mk-1-and-mk-2/)** — Technical architecture, operational parameters, and defense analysis.
@@ -143,7 +144,6 @@ Assessments of autonomous weapon systems under Article 36 of Additional Protocol
 - **[The Impact of AI on Employment: Navigating the Shifting Job Landscape](https://aviperera.com/the-impact-of-ai-on-employment-navigating-the-shifting-job-landscape-in-2024/)** — Technical architecture, operational parameters, and defense analysis.
 - **[Implementing Ethical AI in Small Businesses: A Practical Guide (2024)](https://aviperera.com/implementing-ethical-ai-in-small-businesses-a-practical-guide-2024/)** — Technical architecture, operational parameters, and defense analysis.
 - **[Best AI Ethics Training Programs for Corporations: A 2024 Guide](https://aviperera.com/best-ai-ethics-training-programs-for-corporations-a-2024-guide/)** — Technical architecture, operational parameters, and defense analysis.
-- **[Best AI Regulatory Compliance Tools for Businesses (2026)](https://aviperera.com/best-ai-regulatory-compliance-tools-for-businesses-2024/)** — Technical architecture, operational parameters, and defense analysis.
 <!-- LEGAL-ANALYSES:END -->
 
 ---
