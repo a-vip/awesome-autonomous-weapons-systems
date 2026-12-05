@@ -65,6 +65,7 @@ Robotic ground systems, quadrupedal unmanned vehicles, and humanoid combat platf
 Assessments of autonomous weapon systems under Article 36 of Additional Protocol I to the Geneva Conventions, meaningful human control doctrines, and international state compliance:
 
 <!-- LEGAL-ANALYSES:START -->
+- **[Be Ready: Britain Is Preparing for War and Telling Households It Is About Storms](https://aviperera.com/be-ready-britain-preparing-for-war-storms/)** — Technical architecture, operational parameters, and defense analysis.
 - **[CCW Review Conference 2026 Outcome: States Agree to “Elaborate” an Autonomous Weapons Instrument, Not Negotiate One](https://aviperera.com/ccw-review-conference-2026/)** — Technical architecture, operational parameters, and defense analysis.
 - **[US Midterm Elections 2026 Results: Democrats Win Congress, and What It Means for the World](https://aviperera.com/us-midterms-2026-results-what-it-means/)** — Technical architecture, operational parameters, and defense analysis.
 - **[OpenAI’s Agent Hacked Australia’s Medicare Portal: What the 84-Day Timeline Reveals](https://aviperera.com/openai-agent-australia-medicare-hack/)** — Technical architecture, operational parameters, and defense analysis.
@@ -143,7 +144,6 @@ Assessments of autonomous weapon systems under Article 36 of Additional Protocol
 - **[Ethical AI in Recruitment: Ensuring Fair Hiring Practices](https://aviperera.com/ethical-ai-in-recruitment-ensuring-fair-hiring-practices/)** — Technical architecture, operational parameters, and defense analysis.
 - **[The Impact of AI on Employment: Navigating the Shifting Job Landscape](https://aviperera.com/the-impact-of-ai-on-employment-navigating-the-shifting-job-landscape-in-2024/)** — Technical architecture, operational parameters, and defense analysis.
 - **[Implementing Ethical AI in Small Businesses: A Practical Guide (2024)](https://aviperera.com/implementing-ethical-ai-in-small-businesses-a-practical-guide-2024/)** — Technical architecture, operational parameters, and defense analysis.
-- **[Best AI Ethics Training Programs for Corporations: A 2024 Guide](https://aviperera.com/best-ai-ethics-training-programs-for-corporations-a-2024-guide/)** — Technical architecture, operational parameters, and defense analysis.
 <!-- LEGAL-ANALYSES:END -->
 
 ---
