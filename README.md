@@ -65,6 +65,7 @@ Robotic ground systems, quadrupedal unmanned vehicles, and humanoid combat platf
 Assessments of autonomous weapon systems under Article 36 of Additional Protocol I to the Geneva Conventions, meaningful human control doctrines, and international state compliance:
 
 <!-- LEGAL-ANALYSES:START -->
+- **[The First Review Conference of the TPNW (2026): Outcomes, AI–Nuclear Risks, and the Architecture of Nuclear Justice](https://aviperera.com/tpnw-first-review-conference-2026-analysis/)** — Technical architecture, operational parameters, and defense analysis.
 - **[Be Ready: Britain Is Preparing for War and Telling Households It Is About Storms](https://aviperera.com/be-ready-britain-preparing-for-war-storms/)** — Technical architecture, operational parameters, and defense analysis.
 - **[CCW Review Conference 2026 Outcome: States Agree to “Elaborate” an Autonomous Weapons Instrument, Not Negotiate One](https://aviperera.com/ccw-review-conference-2026/)** — Technical architecture, operational parameters, and defense analysis.
 - **[US Midterm Elections 2026 Results: Democrats Win Congress, and What It Means for the World](https://aviperera.com/us-midterms-2026-results-what-it-means/)** — Technical architecture, operational parameters, and defense analysis.
@@ -143,7 +144,6 @@ Assessments of autonomous weapon systems under Article 36 of Additional Protocol
 - **[AI and Copyright: Navigating Intellectual Property in the Age of Machine Creativity](https://aviperera.com/ai-and-copyright-navigating-intellectual-property-in-the-age-of-machine-creativity/)** — Technical architecture, operational parameters, and defense analysis.
 - **[Ethical AI in Recruitment: Ensuring Fair Hiring Practices](https://aviperera.com/ethical-ai-in-recruitment-ensuring-fair-hiring-practices/)** — Technical architecture, operational parameters, and defense analysis.
 - **[The Impact of AI on Employment: Navigating the Shifting Job Landscape](https://aviperera.com/the-impact-of-ai-on-employment-navigating-the-shifting-job-landscape-in-2024/)** — Technical architecture, operational parameters, and defense analysis.
-- **[Implementing Ethical AI in Small Businesses: A Practical Guide (2024)](https://aviperera.com/implementing-ethical-ai-in-small-businesses-a-practical-guide-2024/)** — Technical architecture, operational parameters, and defense analysis.
 <!-- LEGAL-ANALYSES:END -->
 
 ---
