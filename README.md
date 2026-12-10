@@ -65,6 +65,8 @@ Robotic ground systems, quadrupedal unmanned vehicles, and humanoid combat platf
 Assessments of autonomous weapon systems under Article 36 of Additional Protocol I to the Geneva Conventions, meaningful human control doctrines, and international state compliance:
 
 <!-- LEGAL-ANALYSES:START -->
+- **[Boston Dynamics LS3 AlphaDog](https://aviperera.com/boston-dynamics-ls3-alphadog/)** — Technical architecture, operational parameters, and defense analysis.
+- **[Google Antigravity Review: A Daily User’s Verdict on the Agent-First IDE, 2.0 and the CLI](https://aviperera.com/google-antigravity-review/)** — Technical architecture, operational parameters, and defense analysis.
 - **[The First Review Conference of the TPNW (2026): Outcomes, AI–Nuclear Risks, and the Architecture of Nuclear Justice](https://aviperera.com/tpnw-first-review-conference-2026-analysis/)** — Technical architecture, operational parameters, and defense analysis.
 - **[Be Ready: Britain Is Preparing for War and Telling Households It Is About Storms](https://aviperera.com/be-ready-britain-preparing-for-war-storms/)** — Technical architecture, operational parameters, and defense analysis.
 - **[CCW Review Conference 2026 Outcome: States Agree to “Elaborate” an Autonomous Weapons Instrument, Not Negotiate One](https://aviperera.com/ccw-review-conference-2026/)** — Technical architecture, operational parameters, and defense analysis.
@@ -142,8 +144,6 @@ Assessments of autonomous weapon systems under Article 36 of Additional Protocol
 - **[AI in Healthcare: Balancing Innovation and Patient Rights](https://aviperera.com/ai-in-healthcare-balancing-innovation-and-patient-rights/)** — Technical architecture, operational parameters, and defense analysis.
 - **[The Role of Ethics Review Boards in AI Research and Development](https://aviperera.com/the-role-of-ethics-review-boards-in-ai-research-and-development/)** — Technical architecture, operational parameters, and defense analysis.
 - **[AI and Copyright: Navigating Intellectual Property in the Age of Machine Creativity](https://aviperera.com/ai-and-copyright-navigating-intellectual-property-in-the-age-of-machine-creativity/)** — Technical architecture, operational parameters, and defense analysis.
-- **[Ethical AI in Recruitment: Ensuring Fair Hiring Practices](https://aviperera.com/ethical-ai-in-recruitment-ensuring-fair-hiring-practices/)** — Technical architecture, operational parameters, and defense analysis.
-- **[The Impact of AI on Employment: Navigating the Shifting Job Landscape](https://aviperera.com/the-impact-of-ai-on-employment-navigating-the-shifting-job-landscape-in-2024/)** — Technical architecture, operational parameters, and defense analysis.
 <!-- LEGAL-ANALYSES:END -->
 
 ---
