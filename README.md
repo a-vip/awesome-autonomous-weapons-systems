@@ -65,6 +65,7 @@ Robotic ground systems, quadrupedal unmanned vehicles, and humanoid combat platf
 Assessments of autonomous weapon systems under Article 36 of Additional Protocol I to the Geneva Conventions, meaningful human control doctrines, and international state compliance:
 
 <!-- LEGAL-ANALYSES:START -->
+- **[IDF Where’s Daddy?](https://aviperera.com/wheres-daddy/)** — Technical architecture, operational parameters, and defense analysis.
 - **[IDF Gospel (Habsora)](https://aviperera.com/gospel-habsora/)** — Technical architecture, operational parameters, and defense analysis.
 - **[Boston Dynamics LS3 AlphaDog](https://aviperera.com/boston-dynamics-ls3-alphadog/)** — Technical architecture, operational parameters, and defense analysis.
 - **[Google Antigravity Review: A Daily User’s Verdict on the Agent-First IDE, 2.0 and the CLI](https://aviperera.com/google-antigravity-review/)** — Technical architecture, operational parameters, and defense analysis.
@@ -143,7 +144,6 @@ Assessments of autonomous weapon systems under Article 36 of Additional Protocol
 - **[AI Fairness: Ensuring Equitable Outcomes Across Demographics](https://aviperera.com/ai-fairness-ensuring-equitable-outcomes-across-demographics-2024-guide/)** — Technical architecture, operational parameters, and defense analysis.
 - **[Top 5 AI Ethics Courses for Professionals](https://aviperera.com/top-5-ai-ethics-courses-for-professionals/)** — Technical architecture, operational parameters, and defense analysis.
 - **[AI in Healthcare: Balancing Innovation and Patient Rights](https://aviperera.com/ai-in-healthcare-balancing-innovation-and-patient-rights/)** — Technical architecture, operational parameters, and defense analysis.
-- **[The Role of Ethics Review Boards in AI Research and Development](https://aviperera.com/the-role-of-ethics-review-boards-in-ai-research-and-development/)** — Technical architecture, operational parameters, and defense analysis.
 <!-- LEGAL-ANALYSES:END -->
 
 ---
