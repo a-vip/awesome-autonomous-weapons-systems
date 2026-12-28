@@ -72,6 +72,7 @@ Robotic ground systems, quadrupedal unmanned vehicles, and humanoid combat platf
 Assessments of autonomous weapon systems under Article 36 of Additional Protocol I to the Geneva Conventions, meaningful human control doctrines, and international state compliance:
 
 <!-- LEGAL-ANALYSES:START -->
+- **[Google Suddenly Cancelled My 5 TB AI Pro Plan (and Refunded It): What’s Happening and How to Protect Your Files](https://aviperera.com/google-suddenly-cancelled-my-5-tb-ai-pro-plan-and-refunded-it-whats-happening-and-how-to-protect-your-files/)** — Technical architecture, operational parameters, and defense analysis.
 - **[IDF Where’s Daddy?](https://aviperera.com/wheres-daddy/)** — Technical architecture, operational parameters, and defense analysis.
 - **[Boston Dynamics LS3 AlphaDog](https://aviperera.com/boston-dynamics-ls3-alphadog/)** — Technical architecture, operational parameters, and defense analysis.
 - **[Google Antigravity Review: A Daily User’s Verdict on the Agent-First IDE, 2.0 and the CLI](https://aviperera.com/google-antigravity-review/)** — Technical architecture, operational parameters, and defense analysis.
